@@ -1,0 +1,74 @@
+:root{
+  --bg: #26282b; /* page background (dark grey) */
+  --card: #1f2225; /* card / panel background */
+  --sidebar: #1c1f22; /* sidebar background */
+  --border: #2f3438; /* borders */
+  --muted: #9aa7b6; /* muted text */
+  --accent: #1e90ff; /* blue accent */
+  --text: #e6eef8; /* primary text */
+}
+
+/* Page / text */
+body { background-color: var(--bg) !important; color: var(--text) !important; }
+
+/* Common card/panel backgrounds */
+.bg-white, .bg-gray-50, .bg-gray-100, .bg-emerald-50, .bg-red-50, .bg-orange-50, .bg-blue-50,
+.bg-\[\#f3f4f6\], .bg-\[\#f4f7fa\], .bg-\[\#fcfcfc\] {
+  background-color: var(--card) !important;
+  color: var(--text) !important;
+}
+
+/* Sidebar */
+aside.w-64, .sidebar, .bg-\[\#f4f7fa\], .bg-\[\#f3f4f6\] { background-color: var(--sidebar) !important; }
+
+/* Borders */
+.border-gray-200, .border { border-color: var(--border) !important; }
+
+/* Text */
+.text-gray-500, .text-gray-600, .text-gray-700, .text-gray-900 { color: var(--text) !important; opacity: .95; }
+
+/* Avatar */
+.bg-gray-600 { background-color: #2d3539 !important; }
+
+/* Primary / action buttons - convert existing black buttons to accent blue */
+.bg-black { background-color: var(--accent) !important; color: #fff !important; }
+button.bg-black, .btn.bg-black { background-color: var(--accent) !important; color: #fff !important; }
+
+/* Make the old dashboard active color use the blue accent */
+.bg-\[\#3b4b61\] { background-color: var(--accent) !important; color: #fff !important; }
+
+/* Hover states created by Tailwind */
+.hover\:bg-gray-200:hover, .hover\:bg-gray-50:hover { background-color: #2b3134 !important; }
+
+/* Tables */
+thead.bg-gray-100, thead tr { background-color: #232629 !important; color: var(--muted) !important; }
+tbody tr { border-bottom: 1px solid rgba(255,255,255,0.03); }
+
+/* Accent tints (cards using blue/emerald/etc) */
+.bg-blue-50 { background-color: rgba(30,144,255,0.06) !important; border-color: rgba(30,144,255,0.12) !important; color: #cfefff !important; }
+.bg-emerald-50 { background-color: rgba(16,185,129,0.06) !important; }
+
+/* Ensure links and icons are visible */
+a, a[href] { color: var(--text) !important; }
+
+/* Small helpers */
+.text-muted { color: var(--muted) !important; }
+
+/* Try to keep borders subtle */
+.border-t, .border-b, .border-l, .border-r { border-color: var(--border) !important; }
+
+/* Sidebar link helpers */
+.sidebar a { color: var(--text) !important; }
+.sidebar a.sidebar-link { color: var(--muted) !important; }
+.sidebar a.sidebar-link:hover { background-color: rgba(255,255,255,0.03) !important; color: var(--text) !important; }
+.sidebar a.sidebar-link-active { background-color: var(--accent) !important; color: #fff !important; font-weight: 700; }
+.sidebar .w-5.border-2 { border-color: var(--border) !important; }
+
+/* Heading and muted text helpers */
+.text-gray-800 { color: var(--text) !important; }
+.text-muted { color: var(--muted) !important; }
+
+/* Card helper */
+.bg-card { background-color: var(--card) !important; color: var(--text) !important; }
+
+
